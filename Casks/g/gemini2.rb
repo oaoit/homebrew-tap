@@ -1,4 +1,4 @@
-cask "gemini" do
+cask "gemini2" do
   version "2.10.2,407,1788524594"
   sha256 "15d016426fc5ad2af34fc2fc3b8f84ad45e083f4d7b32888b475cfb68a93753c"
 
